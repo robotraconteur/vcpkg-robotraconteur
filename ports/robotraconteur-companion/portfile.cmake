@@ -1,8 +1,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO robotraconteur/robotraconteur_companion
-    REF v0.4.4
-    SHA512 4a6bd6c31c95bd0bd908cc9099500fb5b0c0f206827e99471ee4c62d1f936220a8f3510bc5717a1e54dd4329abf70ba2d289b0dadfcd2e5de53f3a7beaa40518
+    REF v0.4.5
+    SHA512 38c0385ead0492d80b59587e2c54436dd4f30a9733ffa135f0039f55b3aae7c1b9ecf16f7c9b917c593d558fa15d99a21f24e7bd5d6158b7810dff3ca58daf31
     HEAD_REF master
 )
 
